@@ -16,7 +16,7 @@ Building scalable backend systems and exploring distributed architectures.
 
 ## 👨‍💻 About Me
 
-- 💼 Currently working as an **Associate Software Engineer at Rakuten Symphony**.
+- 💼 Currently working as an **Software Engineer at Rakuten Symphony**.
 - ☕ Experienced in backend development using **Java, Spring Boot, and Microservices**.
 - 🚀 Working on cloud-native telecom applications and **5G network lifecycle management**.
 - 🔄 Experienced with asynchronous processing, Kafka-based messaging, and distributed systems.
